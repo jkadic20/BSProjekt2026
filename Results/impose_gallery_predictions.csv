@@ -1,0 +1,11 @@
+path,actual,predicted,score,correct
+Data\IMPOSE\gallery\00000.png,Synthetic,Real,-1.2078817490380416,False
+Data\IMPOSE\gallery\00001.png,Synthetic,Real,-1.206550563462906,False
+Data\IMPOSE\gallery\00002.png,Synthetic,Real,-1.1251787535414415,False
+Data\IMPOSE\gallery\00003.png,Synthetic,Real,-0.7482318200917948,False
+Data\IMPOSE\gallery\00004.png,Synthetic,Real,-1.2262556796325081,False
+Data\IMPOSE\gallery\00005.png,Synthetic,Real,-0.7917676096525758,False
+Data\IMPOSE\gallery\00006.png,Synthetic,Real,-0.8848758500024898,False
+Data\IMPOSE\gallery\00007.png,Synthetic,Real,-0.7004431952678335,False
+Data\IMPOSE\gallery\00008.png,Synthetic,Real,-1.0963328478756156,False
+Data\IMPOSE\gallery\00009.png,Synthetic,Real,-0.760836286069018,False
