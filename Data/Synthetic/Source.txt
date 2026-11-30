@@ -1,2 +1,4 @@
 DB4_B preuzet s Kaggle (iz istog dataseta kao i real otisci)
 https://www.kaggle.com/datasets/nageshsingh/fvc2002-fingerprints?resource=download
+Licenca:
+Nije specificirana

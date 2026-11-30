@@ -1,2 +1,4 @@
 Preuzeto s githuba
 https://github.com/Yu-Yy/IMPOSE
+Licenca:
+Apache License 2.0.
