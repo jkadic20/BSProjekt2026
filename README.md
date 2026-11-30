@@ -29,4 +29,4 @@ Skupovi se moraju preuzeti s link-ova navedenih u source.txt datotekama (u Data/
 # Pokretanje projekta
 
 Potrebno je otvoriti main.ipynb i odabrati kernel .venv te odabrati Run All.
-Rezultati se spremaju u folderu Results/. Prefik expanded_ se odnosi na drugi LBP model, resnet18_ na CNN. 
+Rezultati se spremaju u folderu Results/. Prefiks expanded_ se odnosi na drugi LBP model, resnet18_ na CNN. 
