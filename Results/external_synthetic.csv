@@ -1,0 +1,11 @@
+path,actual,predicted,score,correct
+Data\AMSL_SynFP\AMSL_Datasets\AMSL_SynFP_SGR_v1\crossmatch_andrey_512_seeds1-50000\fp00000001.png,Synthetic,Real,-0.24595912412091236,False
+Data\AMSL_SynFP\AMSL_Datasets\AMSL_SynFP_SGR_v1\crossmatch_andrey_512_seeds1-50000\fp00000002.png,Synthetic,Real,-0.21154778896726256,False
+Data\AMSL_SynFP\AMSL_Datasets\AMSL_SynFP_SGR_v1\crossmatch_andrey_512_seeds1-50000\fp00000003.png,Synthetic,Real,-0.32344548144415297,False
+Data\AMSL_SynFP\AMSL_Datasets\AMSL_SynFP_SGR_v1\crossmatch_andrey_512_seeds1-50000\fp00000004.png,Synthetic,Real,-0.6533039879205866,False
+Data\AMSL_SynFP\AMSL_Datasets\AMSL_SynFP_SGR_v1\crossmatch_andrey_512_seeds1-50000\fp00000005.png,Synthetic,Real,-0.4046198461776427,False
+Data\AMSL_SynFP\AMSL_Datasets\AMSL_SynFP_SGR_v1\crossmatch_andrey_512_seeds1-50000\fp00000006.png,Synthetic,Real,-1.0137228031461178,False
+Data\AMSL_SynFP\AMSL_Datasets\AMSL_SynFP_SGR_v1\crossmatch_andrey_512_seeds1-50000\fp00000007.png,Synthetic,Real,-0.8303973727479623,False
+Data\AMSL_SynFP\AMSL_Datasets\AMSL_SynFP_SGR_v1\crossmatch_andrey_512_seeds1-50000\fp00000008.png,Synthetic,Real,-0.48547768544084524,False
+Data\AMSL_SynFP\AMSL_Datasets\AMSL_SynFP_SGR_v1\crossmatch_andrey_512_seeds1-50000\fp00000009.png,Synthetic,Real,-0.3792927156918703,False
+Data\AMSL_SynFP\AMSL_Datasets\AMSL_SynFP_SGR_v1\crossmatch_andrey_512_seeds1-50000\fp00000010.png,Synthetic,Real,-0.28751962826476896,False
