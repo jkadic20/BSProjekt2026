@@ -6,4 +6,5 @@ Compressed/
 DB*/
 ForPotentialUsage/
 gallery/
-AMSL_Datasets/
+AMSL_SynFP_*/
+*.zip
